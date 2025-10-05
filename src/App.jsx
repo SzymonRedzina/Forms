@@ -28,8 +28,6 @@ function App() {
     e.preventDefault()
     if (isFormValid()) {
       setSubmittedData({ imie, nazwisko, email, haslo, wiek })
-
-      // reset formularza
       setImie('')
       setNazwisko('')
       setEmail('')
